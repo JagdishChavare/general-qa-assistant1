@@ -1,0 +1,186 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - complementary [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - link "General QA Assistant AI Quality Engineering" [ref=f2e5] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f2e10]:
+            - generic [ref=f2e11]:
+              - generic [ref=f2e12]: General QA
+              - generic [ref=f2e13]: Assistant
+            - paragraph [ref=f2e14]: AI Quality Engineering
+        - button "Close sidebar" [ref=f2e16]
+      - generic [ref=f2e20]:
+        - generic [ref=f2e27]:
+          - paragraph [ref=f2e28]: Active Workspace
+          - paragraph [ref=f2e29]: Enterprise Core QA
+        - generic [ref=f2e30]: Demo
+      - navigation "Main Navigation" [ref=f2e31]:
+        - generic [ref=f2e32]: QA Modules
+        - link "Dashboard" [ref=f2e33] [cursor=pointer]:
+          - /url: /
+        - link "Requirement Analyzer AI Ready" [ref=f2e40] [cursor=pointer]:
+          - /url: /requirements
+          - generic [ref=f2e46]: Requirement Analyzer
+          - generic [ref=f2e47]: AI Ready
+        - link "Test Case Generator 1.4k" [ref=f2e48] [cursor=pointer]:
+          - /url: /test-cases
+          - generic [ref=f2e52]: Test Case Generator
+          - generic [ref=f2e53]: 1.4k
+        - link "Bug Report Generator 28" [ref=f2e54] [cursor=pointer]:
+          - /url: /bugs
+          - generic [ref=f2e64]: Bug Report Generator
+          - generic [ref=f2e65]: "28"
+        - link "Regression Testing" [ref=f2e67] [cursor=pointer]:
+          - /url: /regression
+        - link "API Testing Live" [ref=f2e72] [cursor=pointer]:
+          - /url: /api-testing
+          - generic [ref=f2e78]: API Testing
+          - generic [ref=f2e79]: Live
+        - link "Automation Testing CI/CD" [ref=f2e80] [cursor=pointer]:
+          - /url: /automation
+          - generic [ref=f2e84]: Automation Testing
+          - generic [ref=f2e85]: CI/CD
+        - link "Test Reports" [ref=f2e86] [cursor=pointer]:
+          - /url: /reports
+        - link "Settings" [ref=f2e90] [cursor=pointer]:
+          - /url: /settings
+      - generic [ref=f2e95]:
+        - generic [ref=f2e96]:
+          - generic [ref=f2e97]:
+            - generic [ref=f2e98]: Assistant Engine
+            - generic [ref=f2e99]: READY
+          - paragraph [ref=f2e100]: Pre-configured for local QA pipelines & test automation.
+        - generic [ref=f2e101]:
+          - generic [ref=f2e102]: General QA v1.0
+          - generic [ref=f2e103]: Next.js 16 • TS
+    - generic [ref=f2e104]:
+      - banner [ref=f2e105]:
+        - generic [ref=f2e106]:
+          - button "Open sidebar" [ref=f2e107]
+          - heading [level=1] [ref=f2e110]:
+            - text: Bug Report Generator
+            - generic [ref=f2e111]: Suites Ready
+        - textbox "Search test cases, bug reports, endpoints, suites... (Press ⌘K)" [ref=f2e120]
+        - generic [ref=f2e121]:
+          - button "Run Test Suite" [ref=f2e122]
+          - button "View notifications" [ref=f2e127]
+          - generic [ref=f2e133] [cursor=pointer]: AR
+      - main [ref=f2e136]:
+        - generic [ref=f2e137]:
+          - generic [ref=f2e138]:
+            - generic [ref=f2e140]: "Sandbox Environment:"
+            - generic [ref=f2e141]: Showing mock test suites, bugs, and execution metrics. AI connectors and live database can be linked when ready.
+          - generic [ref=f2e142]: Demo Mode Active
+        - generic [ref=f2e143]:
+          - generic [ref=f2e144]:
+            - generic [ref=f2e145]:
+              - generic [ref=f2e146]: Standardized Defect Logging
+              - generic "This module contains sample mock data for demonstration purposes" [ref=f2e156]: 28 Open Defects in Demo
+            - heading "Bug Report Generator" [level=1] [ref=f2e160]
+            - paragraph [ref=f2e161]: Produce clean, reproducible bug reports formatted for engineering teams, Jira, and GitHub Issues.
+          - generic [ref=f2e162]: "Format: Standard Jira / Markdown"
+        - generic [ref=f2e164]:
+          - generic [ref=f2e165]:
+            - generic [ref=f2e166]:
+              - heading "Log New QA Defect" [level=2] [ref=f2e170]
+              - generic [ref=f2e171]: Structured QA Template
+            - generic [ref=f2e172]:
+              - generic [ref=f2e173]:
+                - generic [ref=f2e174]: Defect Summary / Title *
+                - textbox "e.g. 500 Internal Server Error when uploading avatar > 5MB" [ref=f2e175]
+              - generic [ref=f2e176]:
+                - generic [ref=f2e177]:
+                  - generic [ref=f2e178]: Project
+                  - combobox [ref=f2e179]:
+                    - option "Enterprise Checkout & Payments" [selected]
+                    - option "Customer Authentication & SSO"
+                    - option "Inventory Sync & Warehouse API"
+                - generic [ref=f2e180]:
+                  - generic [ref=f2e181]: Severity
+                  - combobox [ref=f2e182]:
+                    - option "Critical"
+                    - option "Major" [selected]
+                    - option "Minor"
+                    - option "Trivial"
+                - generic [ref=f2e183]:
+                  - generic [ref=f2e184]: Priority
+                  - combobox [ref=f2e185]:
+                    - option "P1"
+                    - option "P2" [selected]
+                    - option "P3"
+                    - option "P4"
+              - generic [ref=f2e186]:
+                - generic [ref=f2e187]: Steps to Reproduce
+                - textbox [ref=f2e188]: 1. Navigate to /checkout 2. Enter invalid CVV code 3. Click Submit Payment
+              - generic [ref=f2e189]:
+                - generic [ref=f2e190]:
+                  - generic [ref=f2e191]: Expected Result
+                  - textbox [ref=f2e192]: Form displays inline CVV validation error without page reload.
+                - generic [ref=f2e193]:
+                  - generic [ref=f2e194]: Actual Result
+                  - textbox [ref=f2e195]: Page crashes with Uncaught TypeError in bundle.js:42.
+              - generic [ref=f2e196]:
+                - generic [ref=f2e197]: "Demo action: adds to queue"
+                - button "Submit Defect" [ref=f2e200]
+          - generic [ref=f2e206]:
+            - generic [ref=f2e207]:
+              - generic [ref=f2e208]:
+                - heading "Defect Triage Stream (4)" [level=3] [ref=f2e209]
+                - paragraph [ref=f2e210]: Recently reported defects awaiting developer assignment
+              - generic "This module contains sample mock data for demonstration purposes" [ref=f2e211]: Live Queue
+            - generic [ref=f2e215]:
+              - generic [ref=f2e216]:
+                - generic [ref=f2e217]:
+                  - generic [ref=f2e218]:
+                    - generic [ref=f2e219]: BUG-401
+                    - generic [ref=f2e220]: Critical
+                    - generic [ref=f2e221]: P1
+                    - generic [ref=f2e222]: Customer Authentication & SSO
+                  - button "Copy Markdown" [ref=f2e223]
+                - paragraph [ref=f2e227]: OAuth redirection loops indefinitely when cookies are disabled in browser
+                - generic [ref=f2e228]:
+                  - generic [ref=f2e229]: "Reporter: Sarah Chen"
+                  - generic [ref=f2e230]: "Status: Investigating"
+                  - generic [ref=f2e231]: 2 hours ago
+              - generic [ref=f2e232]:
+                - generic [ref=f2e233]:
+                  - generic [ref=f2e234]:
+                    - generic [ref=f2e235]: BUG-402
+                    - generic [ref=f2e236]: Minor
+                    - generic [ref=f2e237]: P3
+                    - generic [ref=f2e238]: Enterprise Checkout & Payments
+                  - button "Copy Markdown" [ref=f2e239]
+                - paragraph [ref=f2e243]: Currency dropdown renders duplicate EUR entries on country switch
+                - generic [ref=f2e244]:
+                  - generic [ref=f2e245]: "Reporter: Alex Rivera"
+                  - generic [ref=f2e246]: "Status: In Triage"
+                  - generic [ref=f2e247]: Yesterday
+              - generic [ref=f2e248]:
+                - generic [ref=f2e249]:
+                  - generic [ref=f2e250]:
+                    - generic [ref=f2e251]: BUG-403
+                    - generic [ref=f2e252]: Major
+                    - generic [ref=f2e253]: P2
+                    - generic [ref=f2e254]: Inventory Sync & Warehouse API
+                  - button "Copy Markdown" [ref=f2e255]
+                - paragraph [ref=f2e259]: Webhook payload signature verification fails with HMAC-SHA256 timestamp offset
+                - generic [ref=f2e260]:
+                  - generic [ref=f2e261]: "Reporter: Marcus Vance"
+                  - generic [ref=f2e262]: "Status: Open"
+                  - generic [ref=f2e263]: 3 days ago
+              - generic [ref=f2e264]:
+                - generic [ref=f2e265]:
+                  - generic [ref=f2e266]:
+                    - generic [ref=f2e267]: BUG-404
+                    - generic [ref=f2e268]: Minor
+                    - generic [ref=f2e269]: P4
+                    - generic [ref=f2e270]: Analytics & Reporting Microservice
+                  - button "Copy Markdown" [ref=f2e271]
+                - paragraph [ref=f2e275]: Export test reports to CSV truncates multibyte UTF-8 characters
+                - generic [ref=f2e276]:
+                  - generic [ref=f2e277]: "Reporter: Elena Rostova"
+                  - generic [ref=f2e278]: "Status: Resolved"
+                  - generic [ref=f2e279]: 4 days ago
+  - button "Open Next.js Dev Tools" [ref=f2e285] [cursor=pointer]
+  - alert [ref=f2e289]
